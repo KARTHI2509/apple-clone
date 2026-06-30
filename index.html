@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="https://www.apple.com/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Apple</title>
+    <!-- SF Pro Display Font loading fallback -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body class="ac-nav-overlap globalheader-light">
+    <!-- Navbar Container -->
+    <header id="globalheader">
+      <nav id="globalnav" class="globalnav no-js">
+        <div class="globalnav-content">
+          <!-- Mobile Menu Trigger -->
+          <div class="globalnav-menutrigger">
+            <button id="globalnav-menutrigger-button" aria-label="Menu">
+              <svg width="18" height="18" viewBox="0 0 18 18">
+                <polyline fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" points="2 5, 16 5" class="bread-top"></polyline>
+                <polyline fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" points="2 12, 16 12" class="bread-bottom"></polyline>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Apple Icon Brand (Always in header bar) -->
+          <div class="globalnav-brand">
+            <a href="/" class="globalnav-link globalnav-link-apple" aria-label="Apple">
+              <svg height="44" viewBox="0 0 14 44" width="14" xmlns="http://www.w3.org/2000/svg">
+                <path fill="currentColor" d="m13.0729 17.6825a3.61 3.61 0 0 0 -1.7248 3.0365 3.5132 3.5132 0 0 0 2.1379 3.2223 8.394 8.394 0 0 1 -1.0948 2.2618c-.6816.9812-1.3943 1.9623-2.4787 1.9623s-1.3633-.63-2.613-.63c-1.2187 0-1.6525.6507-2.644.6507s-1.6834-.9089-2.4787-2.0243a9.7842 9.7842 0 0 1 -1.6628-5.2776c0-3.0984 2.014-4.7405 3.9969-4.7405 1.0535 0 1.9314.6919 2.5924.6919.63 0 1.6112-.7333 2.8092-.7333a3.7579 3.7579 0 0 1 3.1604 1.5802zm-3.7284-2.8918a3.5615 3.5615 0 0 0 .8469-2.22 1.5353 1.5353 0 0 0 -.031-.32 3.5686 3.5686 0 0 0 -2.3445 1.2084 3.4629 3.4629 0 0 0 -.8779 2.1585 1.419 1.419 0 0 0 .031.2892 1.19 1.19 0 0 0 .2169.0207 3.0935 3.0935 0 0 0 2.1586-1.1368z"></path>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Navigation Links List (Desktop: horizontal, Mobile: vertical slide-down menu) -->
+          <ul id="globalnav-list" class="globalnav-list">
+            <!-- Mobile Search Bar (Only shown on mobile) -->
+            <li class="globalnav-item globalnav-item-search-mobile">
+              <div class="mobile-search-bar">
+                <svg height="18" viewBox="0 0 15 44" width="15" class="search-icon">
+                  <path fill="currentColor" d="M14.298,27.202l-3.87-3.87c0.701-0.929,1.122-2.081,1.122-3.332c0-3.06-2.489-5.55-5.55-5.55c-3.06,0-5.55,2.49-5.55,5.55 c0,3.061,2.49,5.55,5.55,5.55c1.251,0,2.403-0.421,3.332-1.122l3.87,3.87c0.151,0.151,0.35,0.228,0.548,0.228 s0.396-0.076,0.548-0.228C14.601,27.995,14.601,27.505,14.298,27.202z M1.55,20c0-2.454,1.997-4.45,4.45-4.45 c2.454,0,4.45,1.997,4.45,4.45S8.454,24.45,6,24.45C3.546,24.45,1.55,22.454,1.55,20z"></path>
+                </svg>
+                <input type="text" id="globalnav-search-input-mobile" placeholder="Search apple.com" autocomplete="off" />
+              </div>
+            </li>
+            <li class="globalnav-item" data-flyout="store"><a href="https://www.apple.com/store" class="globalnav-link">Store</a></li>
+            <li class="globalnav-item" data-flyout="mac"><a href="https://www.apple.com/mac" class="globalnav-link">Mac</a></li>
+            <li class="globalnav-item" data-flyout="ipad"><a href="https://www.apple.com/ipad" class="globalnav-link">iPad</a></li>
+            <li class="globalnav-item" data-flyout="iphone"><a href="https://www.apple.com/iphone" class="globalnav-link">iPhone</a></li>
+            <li class="globalnav-item" data-flyout="watch"><a href="https://www.apple.com/watch" class="globalnav-link">Watch</a></li>
+            <li class="globalnav-item" data-flyout="vision"><a href="https://www.apple.com/apple-vision-pro" class="globalnav-link">Vision</a></li>
+            <li class="globalnav-item" data-flyout="airpods"><a href="https://www.apple.com/airpods" class="globalnav-link">AirPods</a></li>
+            <li class="globalnav-item" data-flyout="tv-home"><a href="https://www.apple.com/tv-home" class="globalnav-link">TV & Home</a></li>
+            <li class="globalnav-item" data-flyout="entertainment"><a href="https://www.apple.com/services" class="globalnav-link">Entertainment</a></li>
+            <li class="globalnav-item" data-flyout="accessories"><a href="https://www.apple.com/shop/accessories/all" class="globalnav-link">Accessories</a></li>
+            <li class="globalnav-item" data-flyout="support"><a href="https://support.apple.com" class="globalnav-link">Support</a></li>
+          </ul>
+
+          <!-- Search Trigger (Desktop only in header) -->
+          <div class="globalnav-search">
+            <button id="globalnav-search-button" class="globalnav-link-btn" aria-label="Search apple.com">
+              <svg height="44" viewBox="0 0 15 44" width="15">
+                <path fill="currentColor" d="M14.298,27.202l-3.87-3.87c0.701-0.929,1.122-2.081,1.122-3.332c0-3.06-2.489-5.55-5.55-5.55c-3.06,0-5.55,2.49-5.55,5.55 c0,3.061,2.49,5.55,5.55,5.55c1.251,0,2.403-0.421,3.332-1.122l3.87,3.87c0.151,0.151,0.35,0.228,0.548,0.228 s0.396-0.076,0.548-0.228C14.601,27.995,14.601,27.505,14.298,27.202z M1.55,20c0-2.454,1.997-4.45,4.45-4.45 c2.454,0,4.45,1.997,4.45,4.45S8.454,24.45,6,24.45C3.546,24.45,1.55,22.454,1.55,20z"></path>
+              </svg>
+            </button>
+          </div>
+          
+          <!-- Shopping Bag Toggle (Always in header) -->
+          <div class="globalnav-bag">
+            <button id="globalnav-bag-button" class="globalnav-link-btn" aria-label="Shopping Bag">
+              <svg height="44" viewBox="0 0 14 44" width="14">
+                <path fill="currentColor" d="m11.3535 16.0283h-1.0205a3.4229 3.4229 0 0 0 -3.333-2.9648 3.4229 3.4229 0 0 0 -3.333 2.9648h-1.02a2.1184 2.1184 0 0 0 -2.117 2.1162v7.7155a2.1186 2.1186 0 0 0 2.1162 2.1167h8.707a2.1186 2.1186 0 0 0 2.1168-2.1167v-7.7155a2.1184 2.1184 0 0 0 -2.1165-2.1162zm-4.3535-1.8652a2.3169 2.3169 0 0 1 2.2222 1.8652h-4.4444a2.3169 2.3169 0 0 1 2.2222-1.8652zm5.37 11.6969a1.0182 1.0182 0 0 1 -1.0166 1.0171h-8.7069a1.0182 1.0182 0 0 1 -1.0165-1.0171v-7.7155a1.0178 1.0178 0 0 1 1.0166-1.0166h8.707a1.0178 1.0178 0 0 1 1.0164 1.0166z"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Global Nav Curtain (Overlay Backdrops) -->
+      <div id="globalnav-curtain" class="globalnav-curtain"></div>
+
+      <!-- Navigation Flyout Drawers -->
+      <div id="globalnav-drawers" class="globalnav-drawers">
+        <!-- Store Flyout -->
+        <div class="flyout-drawer" id="drawer-store">
+          <div class="drawer-content">
+            <div class="column">
+              <h3>Shop</h3>
+              <ul>
+                <li><a href="https://www.apple.com/store">Shop the Latest</a></li>
+                <li><a href="https://www.apple.com/mac">Mac</a></li>
+                <li><a href="https://www.apple.com/ipad">iPad</a></li>
+                <li><a href="https://www.apple.com/iphone">iPhone</a></li>
+                <li><a href="#">Apple Watch</a></li>
+                <li><a href="#">Apple Vision Pro</a></li>
+                <li><a href="https://www.apple.com/shop/accessories/all">Accessories</a></li>
+              </ul>
+            </div>
+            <div class="column">
+              <h3>Quick Links</h3>
+              <ul>
+                <li><a href="https://www.apple.com/retail">Find a Store</a></li>
+                <li><a href="https://www.apple.com/today">Today at Apple</a></li>
+                <li><a href="https://www.apple.com/retail/geniusbar">Genius Bar</a></li>
+                <li><a href="https://www.apple.com/shop/trade-in">Apple Trade In</a></li>
+                <li><a href="https://www.apple.com/shop/finance/apple-card">Financing</a></li>
+              </ul>
+            </div>
+            <div class="column">
+              <h3>Shop Special Stores</h3>
+              <ul>
+                <li><a href="https://www.apple.com/shop/refurbished">Certified Refurbished</a></li>
+                <li><a href="https://www.apple.com/education">Education</a></li>
+                <li><a href="https://www.apple.com/business">Business</a></li>
+                <li><a href="https://www.apple.com/shop/veterans-military">Veterans & Military</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mac Flyout -->
+        <div class="flyout-drawer" id="drawer-mac">
+          <div class="drawer-content">
+            <div class="column">
+              <h3>Explore Mac</h3>
+              <ul>
+                <li><a href="https://www.apple.com/mac">Explore All Mac</a></li>
+                <li><a href="https://www.apple.com/macbook-air">MacBook Air</a></li>
+                <li><a href="https://www.apple.com/macbook-pro">MacBook Pro</a></li>
+                <li><a href="https://www.apple.com/imac">iMac</a></li>
+                <li><a href="https://www.apple.com/mac-mini">Mac mini</a></li>
+                <li><a href="https://www.apple.com/mac-studio">Mac Studio</a></li>
+                <li><a href="https://www.apple.com/mac-pro">Mac Pro</a></li>
+                <li><a href="https://www.apple.com/displays">Displays</a></li>
+              </ul>
+            </div>
+            <div class="column">
+              <h3>Shop Mac</h3>
+              <ul>
+                <li><a href="https://www.apple.com/store/buy-mac">Shop Mac</a></li>
+                <li><a href="https://www.apple.com/shop/mac/accessories">Mac Accessories</a></li>
+                <li><a href="https://www.apple.com/shop/finance/apple-card">Financing</a></li>
+              </ul>
+            </div>
+            <div class="column">
+              <h3>More from Mac</h3>
+              <ul>
+                <li><a href="https://support.apple.com/mac">Mac Support</a></li>
+                <li><a href="https://www.apple.com/macos/macos-sequoia">macOS Sequoia</a></li>
+                <li><a href="https://www.apple.com/apple-intelligence">Apple Intelligence</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- iPad Flyout -->
+        <div class="flyout-drawer" id="drawer-ipad">
+          <div class="drawer-content">
+            <div class="column">
+              <h3>Explore iPad</h3>
+              <ul>
+                <li><a href="https://www.apple.com/ipad">Explore All iPad</a></li>
+                <li><a href="https://www.apple.com/ipad-pro">iPad Pro</a></li>
+                <li><a href="https://www.apple.com/ipad-air">iPad Air</a></li>
+                <li><a href="https://www.apple.com/ipad">iPad</a></li>
+                <li><a href="https://www.apple.com/ipad-mini">iPad mini</a></li>
+                <li><a href="https://www.apple.com/apple-pencil">Apple Pencil</a></li>
+                <li><a href="https://www.apple.com/shop/ipad/accessories/keyboards">Keyboards</a></li>
+              </ul>
+            </div>
+            <div class="column">
+              <h3>Shop iPad</h3>
+              <ul>
+                <li><a href="https://www.apple.com/store/buy-ipad">Shop iPad</a></li>
+                <li><a href="https://www.apple.com/shop/ipad/accessories">iPad Accessories</a></li>
+                <li><a href="https://www.apple.com/shop/finance/apple-card">Financing</a></li>
+              </ul>
+            </div>
+            <div class="column">
+              <h3>More from iPad</h3>
+              <ul>
+                <li><a href="https://support.apple.com/ipad">iPad Support</a></li>
+                <li><a href="https://www.apple.com/ipados/ipados-18">iPadOS 19</a></li>
+                <li><a href="https://www.apple.com/apple-intelligence">Apple Intelligence</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- iPhone Flyout -->
+        <div class="flyout-drawer" id="drawer-iphone">
+          <div class="drawer-content">
+            <div class="column">
+              <h3>Explore iPhone</h3>
+              <ul>
+                <li><a href="https://www.apple.com/iphone">Explore All iPhone</a></li>
+                <li><a href="https://www.apple.com/iphone-16-pro">iPhone 17 Pro</a></li>
+                <li><a href="https://www.apple.com/iphone-16">iPhone 17</a></li>
+                <li><a href="https://www.apple.com/iphone-se">iPhone SE</a></li>
+              </ul>
+            </div>
+            <div class="column">
+              <h3>Shop iPhone</h3>
+              <ul>
+                <li><a href="https://www.apple.com/store/buy-iphone">Shop iPhone</a></li>
+                <li><a href="https://www.apple.com/shop/iphone/accessories">iPhone Accessories</a></li>
+                <li><a href="https://www.apple.com/shop/trade-in">Apple Trade In</a></li>
+                <li><a href="https://www.apple.com/shop/finance/apple-card">Financing</a></li>
+              </ul>
+            </div>
+            <div class="column">
+              <h3>More from iPhone</h3>
+              <ul>
+                <li><a href="https://support.apple.com/iphone">iPhone Support</a></li>
+                <li><a href="https://www.apple.com/ios/ios-18">iOS 19</a></li>
+                <li><a href="https://www.apple.com/apple-intelligence">Apple Intelligence</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Search Overlay Dropdown -->
+      <div id="globalnav-search-overlay" class="globalnav-search-overlay">
+        <div class="search-overlay-container">
+          <div class="search-bar">
+            <svg height="18" viewBox="0 0 15 44" width="15" class="search-icon">
+              <path fill="currentColor" d="M14.298,27.202l-3.87-3.87c0.701-0.929,1.122-2.081,1.122-3.332c0-3.06-2.489-5.55-5.55-5.55c-3.06,0-5.55,2.49-5.55,5.55 c0,3.061,2.49,5.55,5.55,5.55c1.251,0,2.403-0.421,3.332-1.122l3.87,3.87c0.151,0.151,0.35,0.228,0.548,0.228 s0.396-0.076,0.548-0.228C14.601,27.995,14.601,27.505,14.298,27.202z M1.55,20c0-2.454,1.997-4.45,4.45-4.45 c2.454,0,4.45,1.997,4.45,4.45S8.454,24.45,6,24.45C3.546,24.45,1.55,22.454,1.55,20z"></path>
+            </svg>
+            <input type="text" id="globalnav-search-input" placeholder="Search apple.com" autocomplete="off" />
+            <button id="globalnav-search-close" aria-label="Close search">Cancel</button>
+          </div>
+          <div class="search-suggestions">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="https://www.apple.com/retail">Find a Store</a></li>
+              <li><a href="https://www.apple.com/shop/trade-in">Apple Trade In</a></li>
+              <li><a href="https://www.apple.com/shop/gift-cards">Gift Cards</a></li>
+              <li><a href="https://www.apple.com/shop/gift-cards">Apple Store Gift Cards</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Shopping Bag Preview Menu -->
+      <div id="globalnav-bag-menu" class="globalnav-bag-menu">
+        <div class="bag-menu-content">
+          <p class="bag-status">Your Bag is empty.</p>
+          <div class="bag-links">
+            <a href="https://secure.apple.com/shop/sign_in" class="button bag-button">Sign In</a>
+            <hr />
+            <ul>
+              <li><a href="https://www.apple.com/shop/account/home">Profile</a></li>
+              <li><a href="https://www.apple.com/shop/account/home">Orders</a></li>
+              <li><a href="https://www.apple.com/shop/account/home">Account Settings</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main" role="main">
+      <!-- HERO 1: iPhone 17 -->
+      <section class="section section-hero hero-iphone-17">
+        <div class="tile-wrapper">
+          <a class="tile-link" href="https://www.apple.com/iphone-16" aria-label="iPhone 17: Magichromatic. Learn more or Buy."></a>
+          <div class="tile-content scroll-animate">
+            <div class="tile-copy-wrapper">
+              <h2 class="tile-headline">iPhone 17</h2>
+              <p class="tile-subhead">Magichromatic.</p>
+            </div>
+            <div class="tile-ctas">
+              <a class="button" href="https://www.apple.com/iphone-16">Learn more</a>
+              <a class="button button-secondary" href="https://www.apple.com/store/buy-iphone">Buy</a>
+            </div>
+          </div>
+          <div class="tile-image-wrapper">
+            <img src="https://www.apple.com/v/home/images/iphone-17/a/hero_iphone_17__ekga3xh1n5aq_large.jpg" alt="iPhone 17 colors in beautiful studio render" class="hero-image" />
+          </div>
+        </div>
+      </section>
+
+      <!-- HERO 2: iPhone 17 Pro -->
+      <section class="section section-hero hero-iphone-17-pro theme-dark">
+        <div class="tile-wrapper">
+          <a class="tile-link" href="https://www.apple.com/iphone-16-pro" aria-label="iPhone 17 Pro: All out Pro. Learn more or Buy."></a>
+          <div class="tile-content scroll-animate">
+            <div class="tile-copy-wrapper">
+              <h2 class="tile-headline">iPhone 17 Pro</h2>
+              <p class="tile-subhead">All out Pro.</p>
+            </div>
+            <div class="tile-ctas">
+              <a class="button" href="https://www.apple.com/iphone-16-pro">Learn more</a>
+              <a class="button button-secondary" href="https://www.apple.com/store/buy-iphone">Buy</a>
+            </div>
+          </div>
+          <div class="tile-image-wrapper">
+            <img src="https://www.apple.com/v/home/images/iphone-17-pro/a/hero_iphone_17_pro__dbaaq3mt8u2q_large.jpg" alt="iPhone 17 Pro showing dynamic triple camera layout" class="hero-image" />
+          </div>
+        </div>
+      </section>
+
+      <!-- HERO 3: MacBook Air M5 -->
+      <section class="section section-hero hero-macbook-air">
+        <div class="tile-wrapper">
+          <a class="tile-link" href="https://www.apple.com/macbook-air" aria-label="MacBook Air: Now supercharged by M5. Learn more or Buy."></a>
+          <div class="tile-content scroll-animate">
+            <div class="tile-copy-wrapper">
+              <h2 class="tile-headline">MacBook Air</h2>
+              <p class="tile-subhead">Now supercharged by M5.</p>
+            </div>
+            <div class="tile-ctas">
+              <a class="button" href="https://www.apple.com/macbook-air">Learn more</a>
+              <a class="button button-secondary" href="https://www.apple.com/store/buy-mac">Buy</a>
+            </div>
+          </div>
+          <div class="tile-image-wrapper">
+            <img src="https://www.apple.com/v/home/images/macbook-air-m5/a/hero_macbook_air_m5__eb1idggd120y_large.jpg" alt="Two thin MacBook Air laptops forming dynamic arrow layout" class="hero-image" />
+          </div>
+        </div>
+      </section>
+
+      <!-- PROMO GRID SECTION (2 columns) -->
+      <section class="section section-promo">
+        <div class="promo-grid">
+          <!-- Promo 1: iPad Air M4 -->
+          <div class="tile-wrapper promo-tile scroll-animate" data-tile-id="ipad-air">
+            <a class="tile-link" href="https://www.apple.com/ipad-air" aria-label="iPad Air: Now supercharged by M4. Learn more or Buy."></a>
+            <div class="tile-content">
+              <div class="tile-copy-wrapper">
+                <h3 class="tile-headline promo-logo-container">
+                  <img src="https://www.apple.com/v/home/images/logos/ipad-air-m4/a/promo_logo_ipad_air__dqdj4ni03quu_large.png" alt="iPad Air Logo" />
+                </h3>
+                <p class="tile-subhead">Now supercharged by M4.</p>
+              </div>
+              <div class="tile-ctas">
+                <a class="button" href="https://www.apple.com/ipad-air">Learn more</a>
+                <a class="button button-secondary" href="https://www.apple.com/store/buy-ipad">Buy</a>
+              </div>
+            </div>
+            <div class="tile-image-wrapper">
+              <img src="https://www.apple.com/v/home/images/ipad-air-m4/a/promo_ipad_air_m4__bgcv7t286k8y_large.jpg" alt="iPad Air renders floating" />
+            </div>
+          </div>
+
+          <!-- Promo 2: AirPods Pro 3 -->
+          <div class="tile-wrapper promo-tile theme-dark scroll-animate" data-tile-id="airpods-pro">
+            <a class="tile-link" href="https://www.apple.com/airpods-pro" aria-label="AirPods Pro 3: The world’s best in-ear Active Noise Cancellation. Learn more or Buy."></a>
+            <div class="tile-content">
+              <div class="tile-copy-wrapper">
+                <h3 class="tile-headline">AirPods Pro 3</h3>
+                <p class="tile-subhead">The world’s best in-ear Active Noise Cancellation.</p>
+              </div>
+              <div class="tile-ctas">
+                <a class="button button-neutral" href="#">Learn more</a>
+                <a class="button button-secondary-neutral" href="https://www.apple.com/store/buy-airpods">Buy</a>
+              </div>
+            </div>
+            <div class="tile-image-wrapper">
+              <img src="https://www.apple.com/v/home/images/airpods-pro-3/a/promo_airpods_pro_3_wc__dtqp7mcsx0a6_large.jpg" alt="AirPods Pro 3 earbud rendering close-up" />
+            </div>
+          </div>
+
+          <!-- Promo 3: MacBook Pro M5 -->
+          <div class="tile-wrapper promo-tile theme-dark scroll-animate" data-tile-id="macbook-pro">
+            <a class="tile-link" href="https://www.apple.com/macbook-pro" aria-label="MacBook Pro: Now with M5, M5 Pro, and M5 Max. Learn more or Buy."></a>
+            <div class="tile-content">
+              <div class="tile-copy-wrapper">
+                <h3 class="tile-headline">MacBook Pro</h3>
+                <p class="tile-subhead">Now with M5, M5 Pro, and M5 Max.</p>
+              </div>
+              <div class="tile-ctas">
+                <a class="button" href="https://www.apple.com/macbook-pro">Learn more</a>
+                <a class="button button-secondary" href="https://www.apple.com/store/buy-mac">Buy</a>
+              </div>
+            </div>
+            <div class="tile-image-wrapper">
+              <img src="https://www.apple.com/v/home/images/macbook-pro/a/promo_macbook_pro__c9td9w1mc8ia_large.jpg" alt="MacBook Pro sleek frame render" />
+            </div>
+          </div>
+
+          <!-- Promo 4: Apple Watch 11 -->
+          <div class="tile-wrapper promo-tile scroll-animate" data-tile-id="apple-watch">
+            <a class="tile-link" href="https://www.apple.com/apple-watch-series-10" aria-label="Apple Watch Series 11: The ultimate way to watch your health. Learn more or Buy."></a>
+            <div class="tile-content">
+              <div class="tile-copy-wrapper">
+                <h3 class="tile-headline promo-logo-container">
+                  <img src="https://www.apple.com/v/home/images/logos/apple-watch-series-11/a/promo_logo_apple_watch_series_11__5r9c4l119tuy_large.png" alt="Apple Watch Series 11 Logo" />
+                </h3>
+                <p class="tile-subhead">The ultimate way to watch your health.</p>
+              </div>
+              <div class="tile-ctas">
+                <a class="button" href="https://www.apple.com/apple-watch-series-10">Learn more</a>
+                <a class="button button-secondary" href="https://www.apple.com/store/buy-watch">Buy</a>
+              </div>
+            </div>
+            <div class="tile-image-wrapper">
+              <img src="https://www.apple.com/v/home/images/apple-watch-series-11/a/promo_apple_watch_series_11__gnlwqxe1jlu2_large.jpg" alt="Apple Watch Series 11 rose gold aluminum profile" />
+            </div>
+          </div>
+
+          <!-- Promo 5: Trade In -->
+          <div class="tile-wrapper promo-tile scroll-animate" data-tile-id="trade-in">
+            <a class="tile-link" href="https://www.apple.com/shop/trade-in" aria-label="Apple Trade In: Get up to $195–$695 in credit when you trade in iPhone 13 or higher. Estimate trade."></a>
+            <div class="tile-content">
+              <div class="tile-copy-wrapper">
+                <h3 class="tile-headline promo-logo-container">
+                  <img src="https://www.apple.com/v/home/images/logos/iphone-tradein/a/promo_logo_iphone_tradein__bb7assu7ubo2_large.png" alt="Apple Trade In Logo" />
+                </h3>
+                <p class="tile-subhead">Get up to $195–$695 in credit when you trade in iPhone 13 or higher.</p>
+              </div>
+              <div class="tile-ctas">
+                <a class="button" href="https://www.apple.com/shop/trade-in">Get your estimate</a>
+              </div>
+            </div>
+            <div class="tile-image-wrapper">
+              <img src="https://www.apple.com/v/home/images/iphone-tradein/a/promo_iphone_tradein__e4hrjxmgmf0i_large.jpg" alt="Apple Trade In promo graphic" />
+            </div>
+          </div>
+
+          <!-- Promo 6: Apple Card -->
+          <div class="tile-wrapper promo-tile scroll-animate" data-tile-id="apple-card">
+            <a class="tile-link" href="https://www.apple.com/apple-card" aria-label="Apple Card: Get up to 3% Daily Cash back with every purchase. Learn more or Apply."></a>
+            <div class="tile-content">
+              <div class="tile-copy-wrapper">
+                <h3 class="tile-headline promo-logo-container">
+                  <img src="https://www.apple.com/v/home/images/logos/apple-card/a/promo_logo_apple_card__28vxrcexz0ia_large.png" alt="Apple Card Logo" />
+                </h3>
+                <p class="tile-subhead">Get up to 3% Daily Cash back with every purchase.</p>
+              </div>
+              <div class="tile-ctas">
+                <a class="button" href="https://www.apple.com/apple-card">Learn more</a>
+                <a class="button button-secondary" href="#">Apply now</a>
+              </div>
+            </div>
+            <div class="tile-image-wrapper">
+              <img src="https://www.apple.com/v/home/images/apple-card/a/promo_apple_card__d8xz4kd4evwy_large.jpg" alt="Apple Card titanium metallic rendering" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CAROUSEL SECTION: Endless Entertainment -->
+      <section class="section section-entertainment" data-analytics-region="endless-entertainment-gallery">
+        <div class="entertainment-container scroll-animate">
+          <div class="entertainment-headline-wrapper">
+            <h2>Endless entertainment.</h2>
+          </div>
+
+          <!-- Carousel Stage -->
+          <div class="carousel-stage-container">
+            <div class="carousel-slider" id="carousel-slider">
+              <!-- Slide 1 -->
+              <div class="carousel-slide active" id="slide-1" data-index="0">
+                <a href="https://tv.apple.com/show/cape-fear" class="slide-link" aria-label="Stream Cape Fear now.">
+                  <div class="slide-bg">
+                    <img src="https://is1-ssl.mzstatic.com/image/thumb/qkaEsaFl5id_Gx38S0IVLw/1250x668sr.jpg" alt="Cape Fear show background" />
+                  </div>
+                  <div class="slide-info">
+                    <img src="https://is1-ssl.mzstatic.com/image/thumb/w-hRWVBPfcq3HixQ-3yZiw/220x54.png" alt="Cape Fear Logo" class="show-logo" />
+                    <div class="slide-cta-row">
+                      <span class="button button-neutral">Stream now</span>
+                      <p class="slide-tagline"><strong>Thriller</strong> • Fear takes hold.</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="carousel-slide" id="slide-2" data-index="1">
+                <a href="https://tv.apple.com" class="slide-link" aria-label="Stream Widow's Bay now.">
+                  <div class="slide-bg">
+                    <img src="https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/78/97/14/7897142a-b8df-f071-fddb-c9bfcc5d8dbb/1081aa3d-8d1e-404a-87ca-7bb9642657c2.png/1250x668sr.jpg" alt="Widow's Bay show background" />
+                  </div>
+                  <div class="slide-info">
+                    <img src="https://is1-ssl.mzstatic.com/image/thumb/vXNv4MQ8aLXIkWQTZxw-BQ/220x54.png" alt="Widow's Bay Logo" class="show-logo" />
+                    <div class="slide-cta-row">
+                      <span class="button button-neutral">Stream now</span>
+                      <p class="slide-tagline"><strong>Mystery</strong> • Don't ask too many questions.</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+              <!-- Slide 3 -->
+              <div class="carousel-slide" id="slide-3" data-index="2">
+                <a href="https://tv.apple.com" class="slide-link" aria-label="Formula 1 on Apple TV.">
+                  <div class="slide-bg">
+                    <img src="https://is1-ssl.mzstatic.com/image/thumb/Features/v4/11/cd/47/11cd47ca-af61-71a8-6b02-4a0af9d55077/a54b4338-9340-422f-b5c6-1420bf850b01.png/1250x668sr.jpg" alt="Formula 1 track background" />
+                  </div>
+                  <div class="slide-info">
+                    <img src="https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/f0/ac/1e/f0ac1e58-0027-49d0-378e-68470edfb0ec/3b7d6fac-0061-401c-9716-742245053fd0.png/220x54.png" alt="Formula 1 Logo" class="show-logo" />
+                    <div class="slide-cta-row">
+                      <span class="button button-neutral">F1 on Apple TV</span>
+                      <p class="slide-tagline">Every Grand Prix, live and on demand.</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+              <!-- Slide 4 -->
+              <div class="carousel-slide" id="slide-4" data-index="3">
+                <a href="https://tv.apple.com/show/sugar" class="slide-link" aria-label="Stream Sugar now.">
+                  <div class="slide-bg">
+                    <img src="https://is1-ssl.mzstatic.com/image/thumb/Hm4A4O3VorNjFFadQnyhcA/1250x668sr.jpg" alt="Sugar background image" />
+                  </div>
+                  <div class="slide-info">
+                    <div class="custom-title-logo text-logo">Sugar</div>
+                    <div class="slide-cta-row">
+                      <span class="button button-neutral">Stream now</span>
+                      <p class="slide-tagline"><strong>Mystery</strong> • New season of Sugar.</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Carousel Controls -->
+          <div class="carousel-controls-bar">
+            <ul class="carousel-dots-list" id="carousel-dots-list">
+              <li class="dot-item active" data-slide-target="1"><button aria-label="Slide 1"></button><span class="dot-timer"></span></li>
+              <li class="dot-item" data-slide-target="2"><button aria-label="Slide 2"></button><span class="dot-timer"></span></li>
+              <li class="dot-item" data-slide-target="3"><button aria-label="Slide 3"></button><span class="dot-timer"></span></li>
+              <li class="dot-item" data-slide-target="4"><button aria-label="Slide 4"></button><span class="dot-timer"></span></li>
+            </ul>
+            <button id="carousel-playpause-btn" class="playpause-btn" aria-label="Pause endless entertainment gallery">
+              <!-- Pause icon default -->
+              <svg viewBox="0 0 56 56" class="icon-pause" width="18" height="18">
+                <path fill="currentColor" d="m21.7334 36.67h2.5342c1.1483 0 1.7324-.5796 1.7324-1.7193v-13.9015c0-1.12-.5841-1.6898-1.7324-1.7193h-2.5342c-1.1483 0-1.7324.5698-1.7324 1.7193v13.9015c-.0297 1.1396.5544 1.7193 1.7324 1.7193zm9.9992 0h2.5347c1.1485 0 1.7327-.5796 1.7327-1.7193v-13.9015c0-1.12-.5842-1.7193-1.7327-1.7193h-2.5347c-1.1485 0-1.7327.5698-1.7327 1.7193v13.9015c0 1.1396.5545 1.7193 1.7327 1.7193z"></path>
+              </svg>
+              <!-- Play icon hidden -->
+              <svg viewBox="0 0 56 56" class="icon-play hidden" width="18" height="18">
+                <path fill="currentColor" d="m23.7555 36.6237c.4478 0 .8598-.1343 1.4241-.4568l10.9178-6.3322c.8598-.5016 1.3614-1.021 1.3614-1.8361 0-.8061-.5016-1.3255-1.3614-1.8271l-10.9178-6.3322c-.5643-.3314-.9762-.4657-1.4241-.4657-.9315 0-1.7555.7165-1.7555 1.9435v13.3629c0 1.227.824 1.9435 1.7555 1.9435z"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="ac-globalfooter" class="ac-globalfooter" role="contentinfo">
+      <div class="ac-gf-content">
+        <!-- Footnotes -->
+        <section class="ac-gf-footnotes">
+          <ol>
+            <li>Trade-in values will vary based on the condition, year, and configuration of your eligible trade-in device. Not all devices are eligible for credit. You must be at least 18 years old to be eligible to trade in for credit or for an Apple Gift Card. Trade-in value may be applied toward qualifying new device purchase, or added to an Apple Gift Card. Actual value awarded is based on receipt of a qualifying device matching the description provided when estimate was made.</li>
+            <li>Subject to credit approval. Valid only on qualifying purchases in the U.S. for new Apple Card accounts.</li>
+          </ol>
+        </section>
+
+        <!-- Directories -->
+        <nav class="ac-gf-directory" aria-label="Apple Directory">
+          <div class="directory-column">
+            <h3>Shop and Learn</h3>
+            <ul>
+              <li><a href="https://www.apple.com/store">Store</a></li>
+              <li><a href="https://www.apple.com/mac">Mac</a></li>
+              <li><a href="https://www.apple.com/ipad">iPad</a></li>
+              <li><a href="https://www.apple.com/iphone">iPhone</a></li>
+              <li><a href="https://www.apple.com/watch">Watch</a></li>
+              <li><a href="https://www.apple.com/apple-vision-pro">Vision</a></li>
+              <li><a href="https://www.apple.com/airpods">AirPods</a></li>
+              <li><a href="https://www.apple.com/tv-home">TV & Home</a></li>
+              <li><a href="https://www.apple.com/airtag">AirTag</a></li>
+              <li><a href="https://www.apple.com/shop/accessories/all">Accessories</a></li>
+              <li><a href="https://www.apple.com/shop/gift-cards">Gift Cards</a></li>
+            </ul>
+          </div>
+          <div class="directory-column">
+            <h3>Account</h3>
+            <ul>
+              <li><a href="https://appleid.apple.com">Manage Your Apple ID</a></li>
+              <li><a href="https://www.apple.com/shop/account/home">Apple Store Account</a></li>
+              <li><a href="https://www.icloud.com">iCloud.com</a></li>
+            </ul>
+            <h3>Entertainment</h3>
+            <ul>
+              <li><a href="https://www.apple.com/apple-one">Apple One</a></li>
+              <li><a href="https://www.apple.com/apple-tv-plus">Apple TV+</a></li>
+              <li><a href="https://www.apple.com/apple-music">Apple Music</a></li>
+              <li><a href="https://www.apple.com/apple-arcade">Apple Arcade</a></li>
+              <li><a href="https://www.apple.com/apple-fitness-plus">Apple Fitness+</a></li>
+              <li><a href="https://www.apple.com/apple-podcasts">Apple Podcasts</a></li>
+              <li><a href="https://www.apple.com/apple-books">Apple Books</a></li>
+              <li><a href="https://www.apple.com/app-store">App Store</a></li>
+            </ul>
+          </div>
+          <div class="directory-column">
+            <h3>Apple Store</h3>
+            <ul>
+              <li><a href="https://www.apple.com/retail">Find a Store</a></li>
+              <li><a href="https://www.apple.com/retail/geniusbar">Genius Bar</a></li>
+              <li><a href="https://www.apple.com/today">Today at Apple</a></li>
+              <li><a href="https://www.apple.com/today/groups">Group Reservations</a></li>
+              <li><a href="https://www.apple.com/today/camp">Apple Camp</a></li>
+              <li><a href="https://www.apple.com/store/app">Apple Store App</a></li>
+              <li><a href="https://www.apple.com/shop/refurbished">Certified Refurbished</a></li>
+              <li><a href="https://www.apple.com/shop/finance/apple-card">Financing</a></li>
+              <li><a href="https://www.apple.com/shop/trade-in">Apple Trade In</a></li>
+              <li><a href="https://www.apple.com/shop/account/home">Order Status</a></li>
+              <li><a href="https://www.apple.com/shop/help">Shopping Help</a></li>
+            </ul>
+          </div>
+          <div class="directory-column">
+            <h3>For Business</h3>
+            <ul>
+              <li><a href="https://www.apple.com/business">Apple and Business</a></li>
+              <li><a href="https://www.apple.com/retail/business">Shop for Business</a></li>
+            </ul>
+            <h3>For Education</h3>
+            <ul>
+              <li><a href="https://www.apple.com/education">Apple and Education</a></li>
+              <li><a href="https://www.apple.com/education/k12">Shop for K-12</a></li>
+              <li><a href="https://www.apple.com/shop/education-pricing">Shop for College</a></li>
+            </ul>
+          </div>
+          <div class="directory-column">
+            <h3>Apple Values</h3>
+            <ul>
+              <li><a href="https://www.apple.com/accessibility">Accessibility</a></li>
+              <li><a href="https://www.apple.com/education">Education</a></li>
+              <li><a href="https://www.apple.com/environment">Environment</a></li>
+              <li><a href="https://www.apple.com/diversity">Inclusion and Diversity</a></li>
+              <li><a href="https://www.apple.com/privacy">Privacy</a></li>
+              <li><a href="https://www.apple.com/racial-equity-justice">Racial Equity and Justice</a></li>
+              <li><a href="https://www.apple.com/supplier-responsibility">Supply Chain</a></li>
+            </ul>
+            <h3>About Apple</h3>
+            <ul>
+              <li><a href="https://www.apple.com/newsroom">Newsroom</a></li>
+              <li><a href="https://www.apple.com/leadership">Apple Leadership</a></li>
+              <li><a href="https://www.apple.com/careers">Career Opportunities</a></li>
+              <li><a href="https://investor.apple.com">Investors</a></li>
+              <li><a href="https://www.apple.com/compliance">Ethics & Compliance</a></li>
+              <li><a href="https://www.apple.com/apple-events">Events</a></li>
+              <li><a href="https://www.apple.com/contact">Contact Apple</a></li>
+            </ul>
+          </div>
+        </nav>
+
+        <!-- Copyright / Legal -->
+        <section class="ac-gf-footer-legal">
+          <div class="ac-gf-footer-shop">
+            More ways to shop: <a href="#">Find an Apple Store</a> or <a href="#">other retailer</a> near you. Or call 1-800-MY-APPLE.
+          </div>
+          <hr />
+          <div class="ac-gf-footer-legal-copyright">
+            <div class="copyright-text">Copyright © 2026 Apple Inc. All rights reserved.</div>
+            <div class="legal-links">
+              <a href="https://www.apple.com/legal/privacy">Privacy Policy</a>
+              <a href="https://www.apple.com/legal/internet-services/terms/site.html">Terms of Use</a>
+              <a href="https://www.apple.com/shop/help/sales_refunds">Sales and Refunds</a>
+              <a href="https://www.apple.com/legal">Legal</a>
+              <a href="https://www.apple.com/sitemap">Site Map</a>
+            </div>
+            <div class="locale-selector">United States</div>
+          </div>
+        </section>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
